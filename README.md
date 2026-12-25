@@ -29,3 +29,24 @@ _________
 2) Google Gemini API integration.
 
 
+___________
+
+### INSTALL
+
+> pip install google-genai pydantic python-frontmatter pyyaml python-dotenv faster-whisper google-api-python-client google-auth-oauthlib
+
+MOVED AWAY from google-genai.
+
+> pip install --upgrade litert-lm
+
+OR BETTER: 
+
+https://huggingface.co/litert-community/gemma-4-E2B-it-litert-lm/tree/main
+
+DL to /models/...
+
+> python -m venv .venv
+.\.venv\Scripts\activate
+
+
+> python -m pip install litert-lm-api
